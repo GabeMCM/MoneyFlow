@@ -1,0 +1,61 @@
+financas/
+│   ├── exemple.env
+│   ├── nodemon.json
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── prisma/
+│   │   ├── schema.prisma
+│   ├── readme
+│   ├── server.ts
+│   ├── src/
+│   │   ├── features/
+│   │   │   ├── v1/
+│   │   │   │   ├── expenses/
+│   │   │   │   │   ├── expenses.controller.ts
+│   │   │   │   │   ├── expenses.routes.ts
+│   │   │   │   │   ├── expenses.service.ts
+│   │   │   │   │   ├── schemas/
+│   │   │   │   │   │   ├── create.ts
+│   │   │   │   │   │   ├── deleteId.ts
+│   │   │   │   │   │   ├── filter.ts
+│   │   │   │   │   │   ├── getAll.ts
+│   │   │   │   │   │   ├── getById.ts
+│   │   │   │   │   │   ├── index.ts
+│   │   │   │   │   │   ├── update.ts
+│   │   │   │   ├── transaction/
+│   │   │   │   │   ├── schemas/
+│   │   │   │   │   │   ├── create.ts
+│   │   │   │   │   │   ├── deleteId.ts
+│   │   │   │   │   │   ├── filter.ts
+│   │   │   │   │   │   ├── getAll.ts
+│   │   │   │   │   │   ├── getById.ts
+│   │   │   │   │   │   ├── index.ts
+│   │   │   │   │   │   ├── update.ts
+│   │   │   │   │   ├── transaction.controller.ts
+│   │   │   │   │   ├── transaction.routes.ts
+│   │   │   │   │   ├── transaction.service.ts
+│   │   │   │   ├── users/
+│   │   │   │   │   ├── schemas/
+│   │   │   │   │   │   ├── create.ts
+│   │   │   │   │   │   ├── deleteId.ts
+│   │   │   │   │   │   ├── getAll.ts
+│   │   │   │   │   │   ├── getById.ts
+│   │   │   │   │   │   ├── index.ts
+│   │   │   │   │   │   ├── update.ts
+│   │   │   │   │   ├── user.controller.ts
+│   │   │   │   │   ├── user.routes.ts
+│   │   │   │   │   ├── user.service.ts
+│   │   ├── generics/
+│   │   │   ├── controllers/
+│   │   │   │   ├── fastify.controller.ts
+│   │   │   ├── database/
+│   │   │   │   ├── db.ts
+│   │   │   ├── services/
+│   │   │   │   ├── prisma.service.ts
+│   │   ├── types/
+│   │   │   ├── index.ts
+│   │   │   ├── interfaces.ts
+│   │   │   ├── types.ts
+│   │   ├── utils/
+│   │   │   ├── route.loader.ts
+│   ├── tsconfig.json
